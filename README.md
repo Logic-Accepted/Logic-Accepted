@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
  <p>🌱 I’m currently learning computer science.</p>
- <p>🔭 I’m currently working on my study of high school.</p>
+ <p>🔭 I’m working on my study of high school.</p>
 __
