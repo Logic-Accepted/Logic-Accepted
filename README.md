@@ -14,6 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
- <p>🌱 I’m currently learning JavaScript.</p>
+ <p>🌱 I’m currently learning computer science.</p>
  <p>🔭 I’m currently working on my study of high school.</p>
 __
